@@ -1,7 +1,7 @@
 import express from "express"
 import morgan from "morgan"
 import "dotenv/config"
-import prisma from "./prisma-client/prisma-client.js"
+import prisma from "./prisma-client/prisma-client.ts"
 import cors from "cors"
 
 const app = express()
