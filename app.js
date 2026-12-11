@@ -7,7 +7,7 @@ import cors from "cors"
 const app = express()
 app.use(express.json())
 app.use(morgan("dev"))
-app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:8080" }))
+app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }))
 
 app.get("/", async (req, res) => {
   try {
