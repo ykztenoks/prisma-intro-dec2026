@@ -2,10 +2,12 @@ import express from "express"
 import morgan from "morgan"
 import "dotenv/config"
 import prisma from "./prisma-client/prisma-client.js"
+import cors from "cors"
 
 const app = express()
 app.use(express.json())
 app.use(morgan("dev"))
+app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:8080" }))
 
 app.get("/", async (req, res) => {
   try {
